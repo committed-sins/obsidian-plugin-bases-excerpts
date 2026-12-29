@@ -9,3 +9,4 @@
 - Always sign Git commits with the user's configured backend and key. Never bypass signing. If signing fails, leave files uncommitted.
 - Verify each newly created commit's signature. If verification is blocked by local trust/verifier configuration, report that limitation without rewriting the signed commit.
 - Write commit messages in English.
+- Name agent branches `<agent>/<topic>`, for example `claude/save-backup`: two to four English words in kebab-case that say what the work is about. Rename generated names such as `claude/project-thread-x7k2p9` before the first push.
